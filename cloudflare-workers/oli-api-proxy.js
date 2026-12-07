@@ -31,7 +31,7 @@ const ALLOWED_ORIGINS = [
   'https://www.oneloveinitative.org',
 ];
 
-const MODEL = 'claude-sonnet-4-5';
+const MODEL = 'claude-sonnet-5-5';
 const MAX_TOKENS = 512;
 const MAX_MESSAGES = 20;         // keep a bounded conversation
 const MAX_CHARS_PER_MSG = 2000;  // one message can't be a novel
