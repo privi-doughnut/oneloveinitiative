@@ -1013,6 +1013,18 @@
        VOLUNTEER FORM
        ------------------------------------------------------------------------ */
 
+
+    /* Volunteer page */
+    .vol-steps { margin: 32px 0 40px; padding-left: 1.4em; max-width: 720px; }
+    .vol-steps li { font-size: 1rem; line-height: 1.8; font-weight: 300; color: rgba(245,245,240,0.75); margin-bottom: 12px; }
+    .vol-gform { background: #fff; border: 1px solid rgba(245,245,240,0.2); max-width: 760px; }
+    .vol-gform iframe { display: block; border: 0; }
+    .vol-thanks { max-width: 760px; margin-top: 24px; padding: 28px 32px; border: 1px solid var(--paper); background: rgba(245,245,240,0.06); }
+    .vol-thanks h3 { font-family: 'Fraunces', serif; font-weight: 400; font-size: 1.5rem; margin-bottom: 12px; color: var(--white, #fff); }
+    .vol-thanks p { font-size: 1rem; line-height: 1.8; font-weight: 300; color: rgba(245,245,240,0.8); }
+    .vol-backup { max-width: 760px; margin-top: 48px; }
+    .vol-backup p { font-size: 1rem; line-height: 1.85; font-weight: 300; color: rgba(245,245,240,0.75); }
+    .vol-backup a { color: inherit; text-decoration: underline; }
     .vol-form-section { padding-top: 0; }
 
     .vol-form {
@@ -2043,6 +2055,7 @@
     <li><a href="#" onclick="showPage('about')">About</a></li>
     <li><a href="#" onclick="showPage('work')">Our Work</a></li>
     <li><a href="#" onclick="showPage('involved')">Get Involved</a></li>
+    <li><a href="#" onclick="showPage('volunteer')">Volunteer</a></li>
     <li><a href="#" onclick="showPage('partners')">Partners</a></li>
     <li><a href="#" onclick="showPage('press')">Press</a></li>
     <li><a href="#" onclick="showPage('faq')">FAQ</a></li>
@@ -2090,13 +2103,13 @@
         <div class="work-cards reveal reveal-delay-1" style="display:grid;grid-template-columns:1fr;gap:1px;margin-top:0;">
           <div class="work-card">
             <div class="work-num">01</div>
-            <h3 class="work-card-title">Fundraising Drives</h3>
-            <p class="work-card-text">We organize student-led fundraising drives at schools, places of worship, and neighborhoods across Charlotte. Buying in bulk stretches every dollar further than collecting items one at a time, so the money raised becomes supplies at wholesale prices.</p>
+            <h3 class="work-card-title">Supply Drives and Fundraising</h3>
+            <p class="work-card-text">Most of what goes into a kit is donated. We gather supplies from dental offices, places of worship, clubs and neighbors, and we raise money for what is left, like the reusable bags.</p>
           </div>
           <div class="work-card">
             <div class="work-num">02</div>
             <h3 class="work-card-title">Kit Assembly</h3>
-            <p class="work-card-text">Student volunteers gather to sort the bulk supplies and pack them into O.L.I Kits — standardized bundles of essential items, ready for distribution to families in need.</p>
+            <p class="work-card-text">Student volunteers meet in teams to pack the supplies into O.L.I Kits, one assembly line at a time. Each kit is checked, then handed to Crisis Assistance Ministry.</p>
           </div>
           <div class="work-card">
             <div class="work-num">03</div>
@@ -2108,17 +2121,47 @@
     </div>
   </section>
 
+  <section class="apart-section">
+    <div class="section-inner">
+      <p class="section-label reveal">What Sets Us Apart</p>
+      <h2 class="section-title reveal">Small to a big organization.<br><em>Everything to the kid who gets it.</em></h2>
+      <p class="section-sub reveal" style="margin-top:16px;">What we do is not new, and it is not big. To a large organization, a toothbrush is a small detail. We take on the small things that bigger organizations do not have room for.</p>
+      <div class="values-grid" style="margin-top:48px;">
+        <div class="value-card reveal">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">Built from what families need</h3>
+          <p class="value-text">Crisis Assistance Ministry tells us what is missing and approves every kit before we pack it. We never hand a kit to anyone ourselves. They give it to a family through someone that family already trusts.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">Made by students</h3>
+          <p class="value-text">Students pack every kit and write every note card by hand. Along the way, we learn to see the person at the stoplight instead of looking away.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">Every donor opens a door</h3>
+          <p class="value-text">Dental offices, places of worship, clubs and neighbors have given supplies and introduced us to others. One dentist we wrote to did not just say yes. He sent us a list of other places to ask.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-3">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">A kit the child keeps</h3>
+          <p class="value-text">Each kit comes in a reusable cotton drawstring bag, the one thing the child keeps, with a handwritten note inside. Most of the contents are donated, so what we buy is mainly the bag.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="kit-section">
     <div class="section-inner">
       <p class="section-label reveal">Current Initiative</p>
       <h2 class="section-title reveal">Children's Dental<br><em>Kit Drive</em></h2>
       <div class="kit-grid">
         <div class="reveal">
-          <p class="section-sub">We are currently raising funds for a drive focused on assembling children's dental kits for families in need, distributed through our partnership with Crisis Assistance Ministry.</p>
+          <p class="section-sub">We have funded about 500 children's dental kits, and student teams are packing them now. Crisis Assistance Ministry approves every kit and gives them to families they already know.</p>
           <ul class="kit-items">
             <li class="kit-item"><span class="kit-dot"></span>Kids Toothbrush</li>
             <li class="kit-item"><span class="kit-dot"></span>Kids Toothpaste</li>
-            <li class="kit-item"><span class="kit-dot"></span>Floss Picks (10 per kit)</li>
+            <li class="kit-item"><span class="kit-dot"></span>Floss Picks (10 per kit, in a sealed bag)</li>
             <li class="kit-item"><span class="kit-dot"></span>Reusable Drawstring Bag</li>
             <li class="kit-item"><span class="kit-dot"></span>Handwritten Note Card</li>
           </ul>
@@ -2184,7 +2227,7 @@
             <div class="countdown-unit"><span class="countdown-num" id="cd-secs">--</span><span class="countdown-unit-label">Secs</span></div>
           </div>
           <div style="margin-top:36px;">
-            <a href="#" class="btn-primary" onclick="showPage('involved')">Sign Up to Volunteer</a>
+            <a href="#" class="btn-primary" onclick="showPage('volunteer')">Sign Up to Volunteer</a>
           </div>
         </div>
         <div class="poster-box reveal reveal-delay-1" id="drive-poster-box">
@@ -2216,6 +2259,7 @@
           <p style="font-size:1rem;line-height:1.85;color:rgba(245,245,240,0.7);font-weight:300;margin-bottom:20px;">The One Love Initiative began with a simple question: what can students actually do to help? Founded by Privi Vijayakumar, O.L.I was built on the belief that young people don't need to wait to make a difference.</p>
           <p style="font-size:1rem;line-height:1.85;color:rgba(245,245,240,0.7);font-weight:300;margin-bottom:20px;">Starting with a children's dental kit drive in Charlotte, NC, we set out to prove that organized, student-led action — backed by strong community partnerships — can create real, measurable impact.</p>
           <p style="font-size:1rem;line-height:1.85;color:rgba(245,245,240,0.7);font-weight:300;">Our goal is 20,000 O.L.I Kits. No deadline — we're just getting started.</p>
+          <p style="font-size:1rem;line-height:1.85;color:rgba(245,245,240,0.7);font-weight:300;margin-bottom:20px;">The reason is personal. When our founder, Privi, was six, he got lost on his bike far from home, and a stranger who was homeless carried him back to his door. The man asked him to promise to use his life to help other people, and then he was gone. Privi never learned his name. The One Love Initiative is how he keeps that promise.</p>
         </div>
         <div class="reveal reveal-delay-1">
           <p class="section-label">Our Mission</p>
@@ -2281,7 +2325,7 @@
         <div class="step">
           <div class="step-num">2</div>
           <h3 class="step-title">Organize Drives</h3>
-          <p class="step-text">Students coordinate and lead fundraising efforts at schools, places of worship, and neighborhoods across Charlotte, then we buy the supplies wholesale.</p>
+          <p class="step-text">Students collect donated supplies from dental offices, places of worship, clubs and neighborhoods, and raise money for what is left, like the reusable bags.</p>
         </div>
         <div class="step">
           <div class="step-num">3</div>
@@ -2303,12 +2347,12 @@
       <h2 class="section-title reveal">Children's Dental<br><em>Kit Drive</em></h2>
       <div class="kit-grid">
         <div class="reveal">
-          <p style="font-size:1rem;line-height:1.8;color:var(--muted);font-weight:300;margin-bottom:32px;">Our pilot drive is focused on assembling children's dental kits for families in need across Charlotte. Each kit is carefully assembled with kid-friendly essentials and distributed through our partnership with Crisis Assistance Ministry.</p>
+          <p style="font-size:1rem;line-height:1.8;color:var(--muted);font-weight:300;margin-bottom:32px;">Our first full run is funded: about 500 children's dental kits for families across Charlotte. Student teams start packing this week, and we aim to deliver to Crisis Assistance Ministry in mid-December. Crisis approves every kit and gives each one to a family they already know. The floss picks go in small sealed bags so every kit stays clean.</p>
           <p class="section-label">Each Kit Contains</p>
           <ul class="kit-items">
             <li class="kit-item"><span class="kit-dot"></span>Kids Toothbrush</li>
             <li class="kit-item"><span class="kit-dot"></span>Kids Toothpaste</li>
-            <li class="kit-item"><span class="kit-dot"></span>Floss Picks (10 per kit)</li>
+            <li class="kit-item"><span class="kit-dot"></span>Floss Picks (10 per kit, in a sealed bag)</li>
             <li class="kit-item"><span class="kit-dot"></span>Reusable Drawstring Bag</li>
             <li class="kit-item"><span class="kit-dot"></span>Handwritten Note Card</li>
           </ul>
@@ -2326,9 +2370,70 @@
 
   <div class="cta-banner reveal">
     <h2>Help Us Hit 20,000 Kits</h2>
-    <p>Every dollar you give buys supplies in bulk, which volunteers assemble into O.L.I Kits for Charlotte families.</p>
+    <p>Every dollar you give covers what donations do not, like the reusable bags, and helps us fund the next drive.</p>
     <a href="https://donate.stripe.com/3cIcMY53Y81g7MK0hl0kE00" target="_blank" rel="noopener noreferrer" class="btn-white">Donate Now</a>
   </div>
+</div>
+
+<!-- ===== VOLUNTEER PAGE ===== -->
+<div class="page" id="volunteer-page">
+  <section style="padding-top:160px;">
+    <div class="section-inner">
+      <p class="section-label reveal">Volunteer</p>
+      <h2 class="section-title reveal">Pack kits with us.<br><em>No experience needed.</em></h2>
+      <p class="section-sub reveal" style="margin-top:16px;">Everything the One Love Initiative does is done by student volunteers, and nobody is paid. Right now that means packing about 500 children's dental kits, which Crisis Assistance Ministry will give to families in Charlotte. All you need is a willingness to show up.</p>
+
+      <div class="values-grid" style="margin-top:48px;">
+        <div class="value-card reveal">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">Pack kits</h3>
+          <p class="value-text">Join an assembly session with other students. We set up an assembly line, bag the floss picks, add the toothbrush, toothpaste and note card, and pack each reusable bag.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">Help with drives</h3>
+          <p class="value-text">Collect supplies from dental offices, places of worship, clubs and neighbors, or help organize a drive at your school.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">Spread the word</h3>
+          <p class="value-text">Take photos and video at events, help with social media, or introduce us to a club, school or business that might want to help.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-3">
+          <div class="value-icon" aria-hidden="true"></div>
+          <h3 class="value-title">Host a session</h3>
+          <p class="value-text">Leading a club or team that needs a service project? We can bring the kits and run an assembly with your members.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:0;">
+    <div class="section-inner">
+      <p class="section-label reveal">How to Sign Up</p>
+      <h2 class="section-title reveal">Fill out the form<br><em>in three minutes</em></h2>
+      <ol class="vol-steps reveal">
+        <li>Fill out the form below with your first and last name, age, grade, school and an email you check often.</li>
+        <li>Tell us when you are free, and whether you can reliably get to events. If you need a ride, say so and we will do our best to work with you.</li>
+        <li>Pick the kinds of work you would enjoy, and add anything you want a board member to know.</li>
+        <li>Press Submit at the bottom of the form. If you are under 13, please ask a parent or guardian to fill it out for you.</li>
+      </ol>
+
+      <div class="vol-gform reveal">
+        <iframe id="vol-gform" title="One Love Initiative volunteer form" data-src="https://docs.google.com/forms/d/e/1FAIpQLSdtIUrdP-y7GqZ1tVUDG2Hu4RDUwQaaPRlEWKHTMeCPQkMSkw/viewform?embedded=true" width="100%" height="1500" frameborder="0" marginheight="0" marginwidth="0">Loading the form...</iframe>
+      </div>
+
+      <div id="vol-thanks" class="vol-thanks" role="status" tabindex="-1" hidden>
+        <h3>Thank you, and welcome to the One Love Initiative.</h3>
+        <p>We got your form. A board member will reach out to you within a week to say hello and tell you about the next kit assembly. If you do not hear from us in a week, email us and we will sort it out.</p>
+      </div>
+
+      <div class="vol-backup reveal">
+        <p class="section-label">Another way to reach us</p>
+        <p>Would rather not use the form, or have a question or something a board member should know quickly? Email us at <a href="mailto:oneloveinitiative.official@gmail.com?subject=Volunteering%20with%20OLI">oneloveinitiative.official@gmail.com</a> and tell us your name, grade, school and when you are free. You can also message us on <a href="https://www.instagram.com/one.love.initiative/" target="_blank" rel="noopener noreferrer">Instagram</a>, or use the <a href="#" onclick="showPage('contact');return false;">contact page</a>.</p>
+      </div>
+    </div>
+  </section>
 </div>
 
 <!-- ===== GET INVOLVED PAGE ===== -->
@@ -2343,8 +2448,8 @@
         <div class="involved-card reveal">
           <div class="involved-icon" aria-hidden="true"></div>
           <h3 class="involved-title">Volunteer</h3>
-          <p class="involved-text">Help organize drives, assist with O.L.I Kit assembly, or promote our initiatives at your school or place of worship. Earn community service hours while making a real difference in Charlotte.</p>
-          <a href="#" class="btn-primary" onclick="showPage('contact')">Sign Up</a>
+          <p class="involved-text">Help pack kits, organize drives, or promote our work at your school or place of worship. Earn community service hours while making a real difference in Charlotte.</p>
+          <a href="#" class="btn-primary" onclick="showPage('volunteer')">Sign Up</a>
         </div>
         <div class="involved-card reveal reveal-delay-1">
           <div class="involved-icon" aria-hidden="true"></div>
@@ -2355,7 +2460,7 @@
         <div class="involved-card reveal reveal-delay-2">
           <div class="involved-icon" aria-hidden="true"></div>
           <h3 class="involved-title">Donate Money</h3>
-          <p class="involved-text">This is the most useful way to help right now. Donations buy supplies at wholesale prices, so every dollar packs more into a kit. We are all volunteers — nobody takes a salary.</p>
+          <p class="involved-text">Donations pay for what supplies do not cover, like the reusable bags and the small sealed bags that keep each kit's floss picks clean, and they help us fund the next drive. We are all volunteers, and nobody takes a salary.</p>
           <a href="https://donate.stripe.com/3cIcMY53Y81g7MK0hl0kE00" target="_blank" rel="noopener noreferrer" class="btn-primary">Donate Now</a>
         </div>
         <div class="involved-card reveal">
@@ -2367,7 +2472,7 @@
         <div class="involved-card reveal reveal-delay-1">
           <div class="involved-icon" aria-hidden="true"></div>
           <h3 class="involved-title">Religious Communities</h3>
-          <p class="involved-text">Places of worship are incredible partners for fundraising and kit assembly. We already have a relationship with the Hindu Center of Charlotte and welcome partnerships with all faith communities across the city.</p>
+          <p class="involved-text">Places of worship are incredible partners for supply drives and kit assembly. On Tuesday, February 2, we will pack kits at Christ Church Episcopal before the MeckMIN Interfaith Harmony Month dinner. We already have a relationship with the Hindu Center of Charlotte and welcome partnerships with all faith communities across the city.</p>
           <a href="#" class="btn-primary" onclick="showPage('contact')">Partner With Us</a>
         </div>
         <div class="involved-card reveal reveal-delay-2">
@@ -2386,7 +2491,7 @@
       <div class="qr-strip-copy">
         <p class="section-label">Take us with you</p>
         <h3 class="qr-strip-title">Put this on a flyer</h3>
-        <p>This code opens the volunteer form above. Print it on a poster, drop it in a
+        <p>This code opens our volunteer page. Print it on a poster, drop it in a
            club slide deck, or stick it on a table at your school — anyone who scans it
            lands straight on the signup.</p>
       </div>
@@ -2398,55 +2503,13 @@
     </div>
   </section>
 
-  <!-- VOLUNTEER SIGNUP FORM -->
+  <!-- VOLUNTEER SIGNUP -->
   <section class="vol-form-section" style="padding-top:0;">
     <div class="section-inner">
       <p class="section-label reveal">Join the Team</p>
       <h2 class="section-title reveal">Sign up to<br><em>volunteer</em></h2>
-      <p class="section-sub reveal" style="margin-top:16px;">Fill out the form below and we'll reach out with everything you need to get started. No experience required — just a willingness to show up.</p>
-      <form class="vol-form" id="vol-form" onsubmit="handleVolunteer(event)">
-        <div class="vol-field">
-          <label class="vol-label" for="vol-name">Full Name</label>
-          <input class="vol-input" type="text" id="vol-name" placeholder="First and last name" required/>
-        </div>
-        <div class="vol-field">
-          <label class="vol-label" for="vol-email">Email Address</label>
-          <input class="vol-input" type="email" id="vol-email" placeholder="you@email.com" required/>
-        </div>
-        <div class="vol-field">
-          <label class="vol-label" for="vol-phone">Phone Number</label>
-          <input class="vol-input" type="tel" id="vol-phone" placeholder="(704) 555-0100"/>
-        </div>
-        <div class="vol-field">
-          <label class="vol-label" for="vol-age">Age / Grade</label>
-          <input class="vol-input" type="text" id="vol-age" placeholder="e.g. 17 / 11th Grade"/>
-        </div>
-        <div class="vol-field full">
-          <label class="vol-label">Availability</label>
-          <div class="vol-checks">
-            <label class="vol-check"><input type="checkbox" name="avail" value="Weekday mornings"/><span>Weekday mornings</span></label>
-            <label class="vol-check"><input type="checkbox" name="avail" value="Weekday afternoons"/><span>Weekday afternoons</span></label>
-            <label class="vol-check"><input type="checkbox" name="avail" value="Weekday evenings"/><span>Weekday evenings</span></label>
-            <label class="vol-check"><input type="checkbox" name="avail" value="Weekend mornings"/><span>Weekend mornings</span></label>
-            <label class="vol-check"><input type="checkbox" name="avail" value="Weekend afternoons"/><span>Weekend afternoons</span></label>
-          </div>
-        </div>
-        <div class="vol-field full">
-          <label class="vol-label">Interests</label>
-          <div class="vol-checks">
-            <label class="vol-check"><input type="checkbox" name="interest" value="Kit assembly"/><span>Kit assembly</span></label>
-            <label class="vol-check"><input type="checkbox" name="interest" value="Drive coordination"/><span>Drive coordination</span></label>
-            <label class="vol-check"><input type="checkbox" name="interest" value="Social media"/><span>Social media</span></label>
-            <label class="vol-check"><input type="checkbox" name="interest" value="School outreach"/><span>School outreach</span></label>
-            <label class="vol-check"><input type="checkbox" name="interest" value="Fundraising"/><span>Fundraising</span></label>
-            <label class="vol-check"><input type="checkbox" name="interest" value="Photography/video"/><span>Photography / video</span></label>
-          </div>
-        </div>
-        <div class="vol-submit">
-          <button class="vol-btn" type="submit" id="vol-btn">Submit Application →</button>
-          <p id="vol-msg" style="margin-top:12px;font-size:0.82rem;display:none;"></p>
-        </div>
-      </form>
+      <p class="section-sub reveal" style="margin-top:16px;">Our volunteer sign-up lives on its own page, with a short form and everything you need to know first.</p>
+      <p class="reveal" style="margin-top:28px;"><a href="#" class="btn-primary" onclick="showPage('volunteer')">Go to the Volunteer Page</a></p>
     </div>
   </section>
 
@@ -2482,7 +2545,7 @@
         <div class="partner-badge">CAM</div>
         <div>
           <h3 class="partner-name">Crisis Assistance Ministry</h3>
-          <p class="partner-desc">Crisis Assistance Ministry provides essential support to Mecklenburg County residents facing financial hardship. As our primary distribution partner, they ensure every O.L.I Kit we assemble reaches the families who need it most. Their decades of experience and deep community trust make them the ideal partner for our mission.</p>
+          <p class="partner-desc">Crisis Assistance Ministry provides essential support to Mecklenburg County residents facing financial hardship. As our primary distribution partner, they ensure every O.L.I Kit we assemble reaches the families who need it most. We have a signed memorandum of understanding with them, and they approve the contents of every kit. Their decades of experience and deep community trust make them the ideal partner for our mission.</p>
         </div>
       </div>
 
@@ -2568,7 +2631,7 @@
         <div class="press-contact">
           <div>
             <p class="section-label">Our Story</p>
-            <p>The One Love Initiative is a student-led community service organization based in Charlotte, NC, founded by Privi Vijayakumar. We raise funds, buy welfare supplies at wholesale, and bring volunteers together to assemble O.L.I Kits — bundles of essential supplies — for individuals and families experiencing hardship, distributed through our partnership with Crisis Assistance Ministry.</p>
+            <p>The One Love Initiative is a student-led community service organization based in Charlotte, NC, founded by Privi Vijayakumar. We gather donated supplies, raise money for the rest, and bring volunteers together to assemble O.L.I Kits — bundles of essential supplies — for individuals and families experiencing hardship, distributed through our partnership with Crisis Assistance Ministry.</p>
           </div>
           <div>
             <p class="section-label">Media Contact</p>
@@ -2598,7 +2661,7 @@
         </div>
         <div class="faq-item" onclick="toggleFaq(this)">
           <div class="faq-question">What is an O.L.I Kit? <div class="faq-toggle">+</div></div>
-          <div class="faq-answer">An O.L.I Kit is a bundle of essential items bought in bulk and packed by our student volunteers. Our current kit is the Children's Dental Kit, which includes a kids toothbrush, toothpaste, 10 floss picks, a reusable drawstring bag, and a handwritten note card.</div>
+          <div class="faq-answer">An O.L.I Kit is a bundle of essential items, mostly donated, packed by our student volunteers. Our current kit is the Children's Dental Kit, which includes a kids toothbrush, toothpaste, 10 floss picks in a small sealed bag, a reusable drawstring bag, and a handwritten note card.</div>
         </div>
         <div class="faq-item" onclick="toggleFaq(this)">
           <div class="faq-question">Who receives the kits? <div class="faq-toggle">+</div></div>
@@ -2610,11 +2673,11 @@
         </div>
         <div class="faq-item" onclick="toggleFaq(this)">
           <div class="faq-question">How do I donate money? <div class="faq-toggle">+</div></div>
-          <div class="faq-answer">Yes — that's the most useful way to help right now. Financial donations go toward purchasing bulk supplies for O.L.I Kit assembly. You can donate securely through our Stripe donation page — click the Donate button in the navigation bar.</div>
+          <div class="faq-answer">Yes. Financial donations pay for what supplies do not cover, like the reusable bags and the sealed bags for the floss picks, and they help fund our next drive. You can donate securely through our Stripe donation page — click the Donate button in the navigation bar.</div>
         </div>
         <div class="faq-item" onclick="toggleFaq(this)">
           <div class="faq-question">How do I volunteer? <div class="faq-toggle">+</div></div>
-          <div class="faq-answer">We'd love to have you! Volunteers help organize drives, assemble kits, and spread the word. Email us at oneloveinitiative.official@gmail.com or fill out the contact form on our Contact page to get started.</div>
+          <div class="faq-answer">We'd love to have you! Volunteers pack kits, help organize drives, and spread the word. Open the Volunteer page and fill out the short form, and a board member will reach out within a week. You can also email us at oneloveinitiative.official@gmail.com.</div>
         </div>
         <div class="faq-item" onclick="toggleFaq(this)">
           <div class="faq-question">Can I start a drive at my school or organization? <div class="faq-toggle">+</div></div>
@@ -2750,7 +2813,7 @@
           <div class="value-card">
             <div class="value-icon" aria-hidden="true"></div>
             <h3 class="value-title">Assembly</h3>
-            <p class="value-text">A small portion covers packaging and materials needed to put kits together efficiently and neatly for distribution.</p>
+            <p class="value-text">A small portion covers packaging, like the small sealed bags that keep each kit's floss picks clean, and other materials needed to put kits together neatly for distribution.</p>
           </div>
           <div class="value-card">
             <div class="value-icon" aria-hidden="true"></div>
@@ -2775,7 +2838,7 @@
     <div class="section-inner">
       <p class="section-label reveal">Legal</p>
       <h2 class="section-title reveal">Privacy<br><em>Policy</em></h2>
-      <p class="section-sub reveal" style="margin-top:16px;">Last updated August 2026. Plain language, no boilerplate — this describes exactly what we collect and why.</p>
+      <p class="section-sub reveal" style="margin-top:16px;">Last updated December 2026. Plain language, no boilerplate — this describes exactly what we collect and why.</p>
 
       <div class="legal-body reveal" style="margin-top:64px;">
         <h3>Who we are</h3>
@@ -2785,16 +2848,16 @@
         <p>We only collect information you type into a form yourself. We do not run advertising trackers, and we do not sell, rent, or trade anything you give us.</p>
         <ul>
           <li><strong>Newsletter</strong> — your email address, so we can tell you when a drive is scheduled.</li>
-          <li><strong>Volunteer application</strong> — your name, email, phone number, age, availability, and the roles you're interested in, so we can contact you about volunteering.</li>
+          <li><strong>Volunteer form</strong> — our volunteer sign-up is a Google Form. It asks for your name, age, grade, school, contact details, availability, and how you get to events, plus a few questions about your interests, so a board member can contact you.</li>
           <li><strong>Contact form</strong> — this one opens your own email app with a pre-filled message. Nothing is submitted to us until you press send in your email client, and we receive it as an ordinary email.</li>
           <li><strong>The OLI assistant</strong> — the messages you type into the chat window. They are sent to our server and on to Anthropic's API to generate a reply. Please don't put sensitive personal information into the chat.</li>
         </ul>
 
         <h3>Where it goes</h3>
-        <p>Newsletter and volunteer submissions are stored in a private Google Sheet, accessible only to OLI organizers. Chat messages are processed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener noreferrer">Anthropic</a> to produce a response. Donations are handled entirely by <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe</a> — payment card details go to Stripe, never to us, and we never see your full card number. This site is hosted on Cloudflare, which keeps standard security and traffic logs.</p>
+        <p>Newsletter submissions are stored in a private Google Sheet, and volunteer form responses go to our organization's Google account, both accessible only to OLI organizers. Chat messages are processed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener noreferrer">Anthropic</a> to produce a response. Donations are handled entirely by <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe</a> — payment card details go to Stripe, never to us, and we never see your full card number. This site is hosted on Cloudflare, which keeps standard security and traffic logs.</p>
 
         <h3>Cookies and analytics</h3>
-        <p>This site sets no cookies of its own and runs no analytics or advertising scripts. Cloudflare may set essential cookies for security and performance. Our typefaces are served by Google Fonts, so loading a page makes a request to Google that includes your IP address; that is the only third-party request the site makes on its own.</p>
+        <p>This site sets no cookies of its own and runs no analytics or advertising scripts. Cloudflare may set essential cookies for security and performance. Our typefaces are served by Google Fonts, so loading a page makes a request to Google that includes your IP address; that is the only third-party request the site makes on its own, apart from the embedded volunteer form, which makes a request to Google only when you open the Volunteer page.</p>
 
         <h3>Young people</h3>
         <p>We are a student organization, and volunteers under 18 are welcome. If you are under 13, please have a parent or guardian submit the form on your behalf. If you believe a child under 13 has given us information directly, email us and we will delete it.</p>
@@ -2846,7 +2909,7 @@
       <h4>Take Action</h4>
       <a href="https://donate.stripe.com/3cIcMY53Y81g7MK0hl0kE00" target="_blank" rel="noopener noreferrer">Donate Now</a>
       <a href="#" onclick="showPage('howtogive')">How to Give</a>
-      <a href="#" onclick="showPage('involved')">Volunteer</a>
+      <a href="#" onclick="showPage('volunteer')">Volunteer</a>
       <a href="#" onclick="showPage('involved')">Start a Drive</a>
       <a href="https://www.instagram.com/one.love.initiative/" target="_blank" rel="noopener noreferrer">Instagram</a>
     </div>
@@ -2953,6 +3016,7 @@
     setTimeout(() => {
       document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
       target.classList.add('active');
+      if (pageId === 'volunteer') loadVolunteerForm();
       window.scrollTo(0, 0);
       // Move focus to the new page so screen readers and keyboard users land
       // on the new content instead of staying on the link they just left.
@@ -2964,6 +3028,23 @@
       }
       initReveal();
     }, 400);
+  }
+
+  // VOLUNTEER FORM — loads the embedded Google Form only when the page opens
+  var volFormLoads = 0;
+  function loadVolunteerForm() {
+    var f = document.getElementById('vol-gform');
+    if (!f || f.getAttribute('src')) return;
+    f.addEventListener('load', function() {
+      volFormLoads++;
+      // First load is the blank form. A second load means Google showed its
+      // confirmation page, i.e. the form was submitted.
+      if (volFormLoads > 1) {
+        var t = document.getElementById('vol-thanks');
+        if (t) { t.hidden = false; t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.focus({ preventScroll: true }); }
+      }
+    });
+    f.setAttribute('src', f.getAttribute('data-src'));
   }
 
   // SCROLL REVEAL
@@ -3021,11 +3102,7 @@
     // Handle ?vol=1 — direct link to volunteer signup (used by QR code on flyers)
     const params = new URLSearchParams(window.location.search);
     if (params.get('vol') === '1') {
-      showPage('involved');
-      setTimeout(function() {
-        const form = document.getElementById('vol-form');
-        if (form) form.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }, 500);
+      showPage('volunteer');
     }
   });
 </script>
