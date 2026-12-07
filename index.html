@@ -3247,7 +3247,7 @@ async function sendOliMessage() {
     }
 
     const data = await res.json();
-    const reply = data.content?.[0]?.text;
+    const reply = (data.content || []).find(function (b) { return b.type === 'text'; })?.text;
 
     if (!reply) {
       addOliMessage(OLI_FALLBACK, 'oli');
