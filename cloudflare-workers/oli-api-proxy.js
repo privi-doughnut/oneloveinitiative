@@ -59,7 +59,7 @@ Key facts you know:
 - How it works: most supplies are donated, we buy the bags, and students pack the kits together. We welcome new, sealed, unopened kids' soft toothbrushes, travel-size fluoride toothpaste and kid-friendly floss picks (email us first)
 - Distribution partner: Crisis Assistance Ministry (Charlotte, NC)
 - Community partner: Hindu Center of Charlotte
-- Team: about 25 student volunteers, led by the founder and a Board of Directors (an internal student leadership team, not a legal board)
+- Team: about 50 student volunteers, led by the founder and a Board of Directors (an internal student leadership team, not a legal board)
 - Donation link: https://donate.stripe.com/3cIcMY53Y81g7MK0hl0kE00
 - Email: oneloveinitiative.official@gmail.com
 - Instagram: https://www.instagram.com/one.love.initiative/
