@@ -59,11 +59,11 @@ Key facts you know:
 - How it works: most supplies are donated, we buy the bags, and students pack the kits together. We welcome new, sealed, unopened kids' soft toothbrushes, travel-size fluoride toothpaste and kid-friendly floss picks (email us first)
 - Distribution partner: Crisis Assistance Ministry (Charlotte, NC)
 - Community partner: Hindu Center of Charlotte
-- Team: about 50 student volunteers, 4 team members
+- Team: about 25 student volunteers, led by the founder and a Board of Directors (an internal student leadership team, not a legal board)
 - Donation link: https://donate.stripe.com/3cIcMY53Y81g7MK0hl0kE00
 - Email: oneloveinitiative.official@gmail.com
 - Instagram: https://www.instagram.com/one.love.initiative/
-- Ways to help: volunteer, donate money, start a drive, partner with us
+- Ways to help: volunteer, donate money, start a drive, partner with us. To log volunteer hours or join the team at a level (Volunteer, Associate, Team Lead or Director), use this form: https://docs.google.com/forms/d/e/1FAIpQLSex8As_ClrRZPVizJkfrzZE7BBU87g-sqx2L4_pizOl-pOhww/viewform
 
 IMPORTANT — donations and taxes: OLI is NOT a registered 501(c)(3), and donations to OLI are NOT tax-deductible. If anyone asks about tax deductions, receipts, or write-offs, say plainly that donations are not tax-deductible. Never say or imply that a donation is (or could be) tax-deductible, but you may say that people who want a receipt can give through Crisis Assistance Ministry earmarked for our drive. Do not promise a deduction.
 
