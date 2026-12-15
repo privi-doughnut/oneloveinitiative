@@ -2085,7 +2085,7 @@
 
   <div class="stats-bar">
     <div class="stat reveal"><div class="stat-num" data-admin="stat-kits">500</div><div class="stat-label">Kits Funded</div></div>
-    <div class="stat reveal reveal-delay-1"><div class="stat-num" data-admin="stat-volunteers">25</div><div class="stat-label">Volunteers</div></div>
+    <div class="stat reveal reveal-delay-1"><div class="stat-num" data-admin="stat-volunteers">50</div><div class="stat-label">Volunteers</div></div>
     <div class="stat reveal reveal-delay-2"><div class="stat-num" data-admin="stat-drives">2</div><div class="stat-label">Drives Organized</div></div>
     <div class="stat reveal reveal-delay-3"><div class="stat-num" data-admin="stat-partners">1</div><div class="stat-label">Partner Organizations</div></div>
   </div>
@@ -2190,7 +2190,7 @@
           <span class="impact-label">Kits Funded</span>
         </div>
         <div class="impact-stat reveal reveal-delay-1">
-          <span class="impact-num" data-count-target="25">25</span>
+          <span class="impact-num" data-count-target="50">50</span>
           <span class="impact-label">Volunteers</span>
         </div>
         <div class="impact-stat reveal reveal-delay-2">
@@ -2413,24 +2413,19 @@
       <p class="section-label reveal">How to Sign Up</p>
       <h2 class="section-title reveal">Fill out the form<br><em>in three minutes</em></h2>
       <ol class="vol-steps reveal">
-        <li>Fill out the form below with your first and last name, age, grade, school and an email you check often.</li>
-        <li>Tell us when you are free, and whether you can reliably get to events. If you need a ride, say so and we will do our best to work with you.</li>
-        <li>Pick the kinds of work you would enjoy, and add anything you want a board member to know.</li>
-        <li>Press Submit at the bottom of the form. If you are under 13, please ask a parent or guardian to fill it out for you.</li>
+        <li>Choose "Join One Love Initiative" in the form below. If you already volunteered with us and want to log your hours, choose "Log my volunteer hours" instead.</li>
+        <li>Fill in your name, grade, school and an email you check often, then pick the level that fits you: Volunteer, Associate, Team Lead or Director. Higher levels ask a few more questions so we can get to know you first.</li>
+        <li>Read our Volunteer Agreement and type your full name to agree to it. If you are under 18, a parent or guardian needs to add their name and email too, so fill it out together.</li>
+        <li>Press Submit at the bottom of the form. A board member will reach out within a week.</li>
       </ol>
 
       <div class="vol-gform reveal">
-        <iframe id="vol-gform" title="One Love Initiative volunteer form" data-src="https://docs.google.com/forms/d/e/1FAIpQLSdtIUrdP-y7GqZ1tVUDG2Hu4RDUwQaaPRlEWKHTMeCPQkMSkw/viewform?embedded=true" width="100%" height="1500" frameborder="0" marginheight="0" marginwidth="0">Loading the form...</iframe>
+        <iframe id="vol-gform" title="One Love Initiative hours and join form" data-src="https://docs.google.com/forms/d/e/1FAIpQLSex8As_ClrRZPVizJkfrzZE7BBU87g-sqx2L4_pizOl-pOhww/viewform?embedded=true" width="100%" height="2200" frameborder="0" marginheight="0" marginwidth="0">Loading the form...</iframe>
       </div>
 
       <div id="vol-thanks" class="vol-thanks" role="status" tabindex="-1" hidden>
         <h3>Thank you, and welcome to the One Love Initiative.</h3>
         <p>We got your form. A board member will reach out to you within a week to say hello and tell you about the next kit assembly. If you do not hear from us in a week, email us and we will sort it out.</p>
-      </div>
-
-      <div class="vol-backup reveal" id="vol-join">
-        <p class="section-label">Already volunteered, or want a bigger role?</p>
-        <p>Use our <a href="https://docs.google.com/forms/d/e/1FAIpQLSex8As_ClrRZPVizJkfrzZE7BBU87g-sqx2L4_pizOl-pOhww/viewform" target="_blank" rel="noopener noreferrer">hours and join form</a> to log your volunteer hours after an event, or to join the team at a level that fits you: Volunteer, Associate, Team Lead or Director. The more responsibility a level has, the more questions we ask, so we get to know you first. Everyone starts with a short trial.</p>
       </div>
 
       <div class="vol-backup reveal">
@@ -2631,7 +2626,7 @@
           <div class="fact-row"><span class="fact-label">Current Drive</span><span class="fact-value">Children's Dental Kit Drive</span></div>
           <div class="fact-row"><span class="fact-label">Distribution Partner</span><span class="fact-value">Crisis Assistance Ministry</span></div>
           <div class="fact-row"><span class="fact-label">Kit Goal</span><span class="fact-value">20,000 O.L.I Kits</span></div>
-          <div class="fact-row"><span class="fact-label">Volunteers</span><span class="fact-value">25</span></div>
+          <div class="fact-row"><span class="fact-label">Volunteers</span><span class="fact-value">50</span></div>
         </div>
         <div class="press-contact">
           <div>
@@ -2929,7 +2924,7 @@
 {
   "stats": {
     "kits": 500,
-    "volunteers": 25,
+    "volunteers": 50,
     "drives": 2,
     "partners": 1
   },
@@ -3044,7 +3039,7 @@
       volFormLoads++;
       // First load is the blank form. A second load means Google showed its
       // confirmation page, i.e. the form was submitted.
-      if (volFormLoads > 1) {
+      if (false && volFormLoads > 1) { // disabled: the form has several pages; Google shows its own thank-you
         var t = document.getElementById('vol-thanks');
         if (t) { t.hidden = false; t.scrollIntoView({ behavior: 'smooth', block: 'center' }); t.focus({ preventScroll: true }); }
       }
