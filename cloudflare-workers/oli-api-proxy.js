@@ -52,7 +52,7 @@ Key facts you know:
 - Founded by Privi Vijayakumar in 2025
 - Based in Charlotte, North Carolina
 - Mission: Mobilize students to assemble and distribute O.L.I Kits (essential supply bundles) for families in need
-- Current drive: Children's Dental Kit Drive. Each kit contains a kids toothbrush, toothpaste, 10 floss picks, a reusable cotton drawstring bag, and a handwritten note card. About 500 kits are funded; none are delivered yet.
+- Current drive: Children's Dental Kit Drive. Each kit contains a kids toothbrush, toothpaste, 10 floss picks, a reusable cotton drawstring bag, and a handwritten note card. 500 kits were assembled by student volunteers and delivered to Crisis Assistance Ministry on December 16, 2026.
 - Crisis Assistance Ministry approves every kit and gives them to families. We have a signed non-financial memorandum of understanding with them (never call them a fiscal sponsor).
 - Upcoming event: Tuesday, February 2, 2027, 6 to 8 PM at Christ Church Episcopal, Charlotte, the MeckMIN Interfaith Harmony Month Kickoff dinner. Our students lead a kit-packing service project first (about 6 to 6:30). For details or to join, email us.
 - Working toward a goal of 20,000 O.L.I Kits (no set deadline)
